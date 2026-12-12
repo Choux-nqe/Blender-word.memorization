@@ -1,0 +1,101 @@
+.stage-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+.stage-item {
+  display: flex;
+}
+.stage-step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  text-align: left;
+  padding: 12px 12px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--stage-color);
+  border-radius: 10px;
+  color: inherit;
+  transition: background 0.12s, border-color 0.12s;
+}
+.stage-step:hover {
+  background: var(--surface-2);
+}
+.stage-step.active {
+  background: #2a2a44;
+  border-color: var(--stage-color);
+}
+
+.stage-basics { --stage-color: var(--c-basics); }
+.stage-modeling { --stage-color: var(--c-modeling); }
+.stage-look { --stage-color: var(--c-look); }
+.stage-rig { --stage-color: var(--c-rig); }
+.stage-layout { --stage-color: var(--c-layout); }
+.stage-animation { --stage-color: var(--c-animation); }
+.stage-render { --stage-color: var(--c-render); }
+
+.stage-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--stage-color);
+  letter-spacing: 0.04em;
+}
+.stage-num::before {
+  content: "工程 ";
+  font-weight: 400;
+  color: var(--text-faint);
+}
+.stage-label {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-strong);
+  line-height: 1.35;
+}
+.stage-desc {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  flex: 1;
+}
+.stage-progress {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 4px;
+}
+.stage-bar {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: #34344f;
+  overflow: hidden;
+}
+.stage-bar-fill {
+  display: block;
+  height: 100%;
+  background: #6fd89a;
+  transition: width 0.2s;
+}
+.stage-count {
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 980px) {
+  .stage-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
+  .stage-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

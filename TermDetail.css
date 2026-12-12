@@ -1,0 +1,239 @@
+.detail {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 0.9rem;
+  padding: 4px 0;
+  margin-bottom: 16px;
+}
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.detail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+.detail-titles {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.detail-title {
+  margin: 0;
+  font-size: 1.85rem;
+  line-height: 1.35;
+  color: var(--text-strong);
+}
+.detail-en {
+  color: var(--text-faint);
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+}
+
+.detail-definition {
+  font-size: 1.1rem;
+  color: #eaeaf4;
+  line-height: 1.8;
+  margin: 0 0 24px;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  margin-bottom: 22px;
+}
+.section-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin: 0 0 8px;
+  color: #9d9dbb;
+}
+.section-body {
+  margin: 0;
+  line-height: 1.85;
+  color: #d6d6e6;
+}
+
+.section-why {
+  background: #2a2616;
+  border-left: 3px solid #e0b64a;
+  padding: 14px 16px;
+  border-radius: 0 8px 8px 0;
+}
+.section-why .section-label {
+  color: #e0c06a;
+}
+
+.section-philo {
+  background: #241c33;
+  border-left: 3px solid #a76fe0;
+  padding: 14px 16px;
+  border-radius: 0 8px 8px 0;
+}
+.section-philo .section-label {
+  color: #c79cf0;
+}
+
+/* ---------- Lists ---------- */
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.list li {
+  position: relative;
+  padding: 4px 0 4px 26px;
+  line-height: 1.7;
+  color: #d6d6e6;
+}
+.list-good li::before {
+  content: "✓";
+  position: absolute;
+  left: 2px;
+  color: #5fd38a;
+  font-weight: 700;
+}
+.list-bad li::before {
+  content: "✕";
+  position: absolute;
+  left: 2px;
+  color: #e06a7a;
+  font-weight: 700;
+}
+.section-mistakes {
+  background: #2a1a1e;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.section-mistakes .section-label {
+  color: #e59aa6;
+}
+
+/* ---------- Mission ---------- */
+.mission {
+  background: #16261c;
+  border: 1px solid #2f5a3f;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+.mission-label {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #6fd89a;
+  margin-bottom: 4px;
+}
+.mission-text {
+  margin: 0;
+  color: #d4f0de;
+  line-height: 1.75;
+}
+
+/* ---------- Learned toggle ---------- */
+.learned-btn {
+  width: 100%;
+  padding: 11px 16px;
+  margin-bottom: 26px;
+  background: transparent;
+  border: 1px dashed #4a7a5c;
+  border-radius: 10px;
+  color: #9fdcb6;
+  font-size: 0.92rem;
+}
+.learned-btn:hover {
+  background: #16261c;
+}
+.learned-btn.is-learned {
+  background: #1d3a29;
+  border-style: solid;
+  border-color: #3f8a5d;
+  color: #c9f3d8;
+  font-weight: 600;
+}
+
+/* ---------- Related ---------- */
+.related-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.related-chip {
+  font-size: 0.84rem;
+  padding: 6px 13px;
+  border-radius: 16px;
+  background: #22223a;
+  border: 1px solid #343452;
+  color: #a0a0c0;
+}
+.related-chip.clickable {
+  color: #ffb985;
+  border-color: #6a4c34;
+}
+.related-chip.clickable:hover {
+  background: #2e2416;
+  border-color: var(--accent);
+}
+
+/* ---------- Pager ---------- */
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.pager-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: inherit;
+  min-width: 0;
+}
+.pager-btn:hover {
+  border-color: #ff9d5c80;
+  background: var(--surface-2);
+}
+.pager-next {
+  text-align: right;
+  align-items: flex-end;
+}
+.pager-dir {
+  font-size: 0.72rem;
+  color: var(--text-faint);
+}
+.pager-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-strong);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+  .detail-title {
+    font-size: 1.5rem;
+  }
+  .detail-definition {
+    font-size: 1.02rem;
+  }
+}
