@@ -1,2 +1,1 @@
-BUILD_PATH=docs
-GENERATE_SOURCEMAP=false
+This file tells GitHub Pages to serve the folder as-is.
